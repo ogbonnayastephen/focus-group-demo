@@ -61,4 +61,4 @@ Try the interactive browser tool here: [link to your artifact]
 ---
 
 Built during a LinkedIn live demo on synthetic focus groups.
-Follow for more: https://linkedin.com/in/ogbonnayastephen
+Follow for more: https://linkedin.com/in/ogbonnayastephen# focus-group-demo
